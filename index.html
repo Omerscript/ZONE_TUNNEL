@@ -745,7 +745,7 @@ input,textarea,.code-block,.key-value,.modal-input{user-select:text}
                         <div class="settings-title">🐍 مثال بلغة Python</div>
 <pre class="code-block">import requests
 
-API_URL = "https://pedigree-hankering-unmixable.ngrok-free.dev"
+API_URL = "https://tradition-thriving-repair.ngrok-free.dev"
 API_KEY = "ضع_مفتاحك_هنا"
 
 headers = {
@@ -763,7 +763,7 @@ print(response.json())</pre>
 
                     <div class="settings-section">
                         <div class="settings-title">🌐 مثال بلغة JavaScript</div>
-<pre class="code-block">const API_URL = "https://pedigree-hankering-unmixable.ngrok-free.dev";
+<pre class="code-block">const API_URL = "https://tradition-thriving-repair.ngrok-free.dev";
 const API_KEY = "ضع_مفتاحك_هنا";
 
 fetch(API_URL + "/api/user/me", {
@@ -867,7 +867,7 @@ fetch(API_URL + "/api/user/me", {
                             <div><span style="color:var(--txt3)">Tunnel ID:  </span><span style="color:var(--cyanL)">1</span></div>
                             <div><span style="color:var(--txt3)">Token:      </span><span style="color:var(--cyanL)">tun_f5iLTIYUCW4GsTrHxGFhYRPx1sbk1EpBWrt7hA53QTs</span></div>
                             <div><span style="color:var(--txt3)">Local Port: </span><span style="color:var(--cyanL)">5000</span></div>
-                            <div><span style="color:var(--txt3)">Public URL: </span><span style="color:var(--cyanL)">https://.../t/abc123/</span></div>
+                            <div><span style="color:var(--txt3)">Public URL: </span><span style="color:var(--cyanL)">https://tradition-thriving-repair.ngrok-free.dev/t/abc123/</span></div>
                         </div>
                         <div class="alert alert-warning">
                             <span class="alert-icon">🔒</span>
@@ -927,8 +927,8 @@ HTTPServer(("0.0.0.0", 5000), Handler).serve_forever()</pre>
                             في Terminal <strong>ثالث</strong> (لا تغلق الأولين)، شغّل هذا الأمر. استبدل القيم باللي حصلت عليها من الخطوة 2:
                         </div>
                         <div class="tunnel-cmd-wrap">
-                            <pre class="tunnel-cmd">python zonetunnel.py --client https://pedigree-hankering-unmixable.ngrok-free.dev 1 tun_xxxxxxxxxxxx 5000</pre>
-                            <button class="tunnel-cmd-copy" onclick="copyText('python zonetunnel.py --client https://pedigree-hankering-unmixable.ngrok-free.dev 1 tun_xxxxxxxxxxxx 5000','📋 تم النسخ')">📋</button>
+                            <pre class="tunnel-cmd">python zonetunnel.py --client https://tradition-thriving-repair.ngrok-free.dev 1 tun_xxxxxxxxxxxx 5000</pre>
+                            <button class="tunnel-cmd-copy" onclick="copyText('python zonetunnel.py --client https://tradition-thriving-repair.ngrok-free.dev 1 tun_xxxxxxxxxxxx 5000','📋 تم النسخ')">📋</button>
                         </div>
                         <div style="background:rgba(0,0,0,.3);border-radius:12px;padding:16px;margin:14px 0;font-size:13px;line-height:2;color:var(--txt2)">
                             <div style="color:var(--purpleL);font-weight:700;margin-bottom:8px">📌 شرح الأمر:</div>
@@ -950,7 +950,7 @@ HTTPServer(("0.0.0.0", 5000), Handler).serve_forever()</pre>
                             افتح الرابط العام في أي متصفح — من أي جهاز في العالم:
                         </div>
                         <div class="key-value-wrapper" style="margin-top:10px">
-                            <div class="key-value">https://pedigree-hankering-unmixable.ngrok-free.dev/t/{slug}/</div>
+                            <div class="key-value">https://tradition-thriving-repair.ngrok-free.dev/t/{slug}/</div>
                         </div>
                         <div class="alert alert-success" style="margin-top:14px">
                             <span class="alert-icon">🎉</span>
@@ -996,7 +996,7 @@ from http.client import HTTPConnection
 # ═══════════════════════════════════════════════════════
 # 🔧 الإعدادات — عدّلها من هنا فقط
 # ═══════════════════════════════════════════════════════
-API_URL    = "https://pedigree-hankering-unmixable.ngrok-free.dev"
+API_URL    = "https://tradition-thriving-repair.ngrok-free.dev"
 TUNNEL_ID  = 1
 TOKEN      = "tun_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
 LOCAL_HOST = "127.0.0.1"
@@ -1040,7 +1040,6 @@ def log(msg, icon="ℹ️"):
 # ═══════════════════════════════════════════════════════
 def forward_to_local(method, path, headers, body_bytes):
     """يرسل الطلب لسكربتك المحلي ويرجع (status, headers, body)"""
-    # احذف هيدرات ممنوعة
     clean = {k: v for k, v in headers.items()
              if k.lower() not in ("host", "content-length", "connection",
                                    "transfer-encoding", "keep-alive")}
@@ -1106,7 +1105,6 @@ def handle_request(req):
 
     log(f"← {status}  ({len(resp_body)}B)", "✅")
 
-    # أرسل الرد للسيرفر
     api_post("/api/tunnel/respond", {
         "req_id": req_id,
         "status": status,
@@ -1127,7 +1125,6 @@ def main():
     signal.signal(signal.SIGINT, stop_handler)
     signal.signal(signal.SIGTERM, stop_handler)
 
-    # فحص النفق أولاً
     log("فحص النفق...", "🔍")
     code, resp = api_post("/api/tunnel/check", {
         "tunnel_id": TUNNEL_ID, "token": TOKEN
@@ -1144,24 +1141,20 @@ def main():
     log("بدأ السحب (Polling)... اضغط Ctrl+C للإيقاف", "🎯")
     print("─" * 60)
 
-    # الحلقة الرئيسية
     errors = 0
     while running:
         try:
             status, data = poll_once()
 
             if status == 200 and isinstance(data, dict):
-                # فُكّ الغلاف
                 payload = data.get("data") or data
                 if isinstance(payload, str):
-                    # قد تكون مشفرة بـ base64 — تجاهلنا هنا لأننا مبسطين
                     payload = json.loads(base64.b64decode(payload))
 
                 if payload.get("type") == "request":
                     errors = 0
                     handle_request(payload)
                 else:
-                    # idle — لا جديد
                     pass
             else:
                 errors += 1
@@ -1452,7 +1445,7 @@ if __name__ == "__main__":
     });
 })();
 
-const API = "https://pedigree-hankering-unmixable.ngrok-free.dev";
+const API = "https://tradition-thriving-repair.ngrok-free.dev";
 
 let currentUser = null;
 let signupData = { firstName: '', lastName: '', email: '' };
@@ -1933,11 +1926,12 @@ function startResendTimer() {
     clearInterval(resendTimerInterval);
     resendTimerInterval = setInterval(() => {
         sec--;
-        timerEl.textContent = sec;
+        const t = document.getElementById('resend-timer');
+        if (t) t.textContent = sec;
         if (sec <= 0) {
             clearInterval(resendTimerInterval);
             btn.disabled = false;
-            btn.innerHTML = 'إعادة إرسال الكود';
+            btn.textContent = 'إعادة إرسال الكود';
         }
     }, 1000);
 }
@@ -2120,7 +2114,6 @@ function startResetTimer() {
     if (!btn || !timerEl) return;
     let sec = 60;
     btn.disabled = true;
-    timerEl.textContent = sec;
     btn.innerHTML = 'إعادة إرسال الكود (<span id="reset-timer">' + sec + '</span> ث)';
     clearInterval(resetTimerInterval);
     resetTimerInterval = setInterval(() => {
@@ -2691,7 +2684,6 @@ document.addEventListener('DOMContentLoaded', () => {
     setupCodeInputs('verify-code-inputs');
     setupCodeInputs('reset-code-inputs');
 
-    // Password match live check in settings
     const np2 = document.getElementById('settings-new-password2');
     const np1 = document.getElementById('settings-new-password');
     if (np1 && np2) {
@@ -2703,17 +2695,14 @@ document.addEventListener('DOMContentLoaded', () => {
         np2.addEventListener('input', check);
     }
 
-    // Initial routing
     if (!location.hash) location.hash = '/';
     handleRoute();
 });
 
-// Global error handler
 window.addEventListener('error', e => {
     console.error('[ZONE TUNNEL]', e.error || e.message);
 });
 
-// Scroll to top when clicking logo
 window.scrollToTop = () => window.scrollTo({ top: 0, behavior: 'smooth' });
 </script>
 </body>
