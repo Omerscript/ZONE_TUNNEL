@@ -308,6 +308,9 @@ input,textarea,.code-block,.key-value,.modal-input{user-select:text}
 </div>
 <div class="bg-grid"></div>
 
+<!-- ═══════════════════════════════════════════════════════ -->
+<!-- PAGE: LANDING -->
+<!-- ═══════════════════════════════════════════════════════ -->
 <div class="page active" id="page-landing">
     <nav class="navbar">
         <div class="container nav-inner">
@@ -360,6 +363,9 @@ input,textarea,.code-block,.key-value,.modal-input{user-select:text}
     </footer>
 </div>
 
+<!-- ═══════════════════════════════════════════════════════ -->
+<!-- PAGE: LOGIN -->
+<!-- ═══════════════════════════════════════════════════════ -->
 <div class="page" id="page-login">
     <div class="auth-wrapper">
         <div class="auth-card">
@@ -382,6 +388,9 @@ input,textarea,.code-block,.key-value,.modal-input{user-select:text}
     </div>
 </div>
 
+<!-- ═══════════════════════════════════════════════════════ -->
+<!-- PAGE: FORGOT PASSWORD -->
+<!-- ═══════════════════════════════════════════════════════ -->
 <div class="page" id="page-forgot">
     <div class="auth-wrapper">
         <div class="auth-card">
@@ -403,6 +412,9 @@ input,textarea,.code-block,.key-value,.modal-input{user-select:text}
     </div>
 </div>
 
+<!-- ═══════════════════════════════════════════════════════ -->
+<!-- PAGE: RESET CODE -->
+<!-- ═══════════════════════════════════════════════════════ -->
 <div class="page" id="page-reset-code">
     <div class="auth-wrapper">
         <div class="auth-card">
@@ -433,6 +445,9 @@ input,textarea,.code-block,.key-value,.modal-input{user-select:text}
     </div>
 </div>
 
+<!-- ═══════════════════════════════════════════════════════ -->
+<!-- PAGE: RESET PASSWORD -->
+<!-- ═══════════════════════════════════════════════════════ -->
 <div class="page" id="page-reset-password">
     <div class="auth-wrapper">
         <div class="auth-card">
@@ -474,6 +489,9 @@ input,textarea,.code-block,.key-value,.modal-input{user-select:text}
     </div>
 </div>
 
+<!-- ═══════════════════════════════════════════════════════ -->
+<!-- PAGE: SIGNUP STEP 1 -->
+<!-- ═══════════════════════════════════════════════════════ -->
 <div class="page" id="page-signup">
     <div class="auth-wrapper">
         <div class="auth-card">
@@ -504,6 +522,9 @@ input,textarea,.code-block,.key-value,.modal-input{user-select:text}
     </div>
 </div>
 
+<!-- ═══════════════════════════════════════════════════════ -->
+<!-- PAGE: VERIFY EMAIL -->
+<!-- ═══════════════════════════════════════════════════════ -->
 <div class="page" id="page-verify">
     <div class="auth-wrapper">
         <div class="auth-card">
@@ -534,6 +555,9 @@ input,textarea,.code-block,.key-value,.modal-input{user-select:text}
     </div>
 </div>
 
+<!-- ═══════════════════════════════════════════════════════ -->
+<!-- PAGE: CREATE PASSWORD -->
+<!-- ═══════════════════════════════════════════════════════ -->
 <div class="page" id="page-password">
     <div class="auth-wrapper">
         <div class="auth-card">
@@ -567,6 +591,9 @@ input,textarea,.code-block,.key-value,.modal-input{user-select:text}
     </div>
 </div>
 
+<!-- ═══════════════════════════════════════════════════════ -->
+<!-- PAGE: WELCOME -->
+<!-- ═══════════════════════════════════════════════════════ -->
 <div class="page" id="page-welcome">
     <div class="auth-wrapper">
         <div class="auth-card">
@@ -578,13 +605,16 @@ input,textarea,.code-block,.key-value,.modal-input{user-select:text}
                     <span class="alert-icon">💬</span>
                     <div>لأي مشكلة أو استفسار، تواصل معنا عبر <strong>zonetunnel@gmail.com</strong></div>
                 </div>
-                <button class="btn btn-primary btn-full btn-lg" style="margin-bottom:12px" onclick="navigate('/KEYS')">🔑 إنشاء أول مفتاح API</button>
+                <button class="btn btn-primary btn-full btn-lg" style="margin-bottom:12px" onclick="navigate('/keys')">🔑 إنشاء أول مفتاح API</button>
                 <button class="btn btn-ghost btn-full" onclick="navigate('/dashboard')">الانتقال إلى لوحة التحكم →</button>
             </div>
         </div>
     </div>
 </div>
 
+<!-- ═══════════════════════════════════════════════════════ -->
+<!-- PAGE: RESET SUCCESS -->
+<!-- ═══════════════════════════════════════════════════════ -->
 <div class="page" id="page-reset-success">
     <div class="auth-wrapper">
         <div class="auth-card">
@@ -598,6 +628,9 @@ input,textarea,.code-block,.key-value,.modal-input{user-select:text}
     </div>
 </div>
 
+<!-- ═══════════════════════════════════════════════════════ -->
+<!-- PAGE: DASHBOARD -->
+<!-- ═══════════════════════════════════════════════════════ -->
 <div class="page" id="page-dashboard">
     <div class="dashboard">
         <aside class="dashboard-sidebar" id="sidebar">
@@ -610,23 +643,23 @@ input,textarea,.code-block,.key-value,.modal-input{user-select:text}
             </div>
             <nav class="sidebar-nav">
                 <button class="nav-item" data-tab="home" onclick="navigate('/dashboard')"><span class="nav-icon">🏠</span> البداية</button>
-                <button class="nav-item" data-tab="keys" onclick="navigate('/KEYS')"><span class="nav-icon">🔑</span> مفاتيح API</button>
-                <button class="nav-item" data-tab="tunnels" onclick="navigate('/TUNNELS')"><span class="nav-icon">🌐</span> الأنفاق النشطة</button>
-                <button class="nav-item" data-tab="connect" onclick="navigate('/CONNECT')"><span class="nav-icon">🔗</span> اربط سكربتك</button>
-                <button class="nav-item" data-tab="settings" onclick="navigate('/SETTINGS')"><span class="nav-icon">⚙️</span> إعدادات الحساب</button>
-                <button class="nav-item" data-tab="support" onclick="navigate('/SUPPORT')"><span class="nav-icon">💬</span> الدعم الفني</button>
-                <button class="nav-item" data-tab="terms" onclick="navigate('/TERMS')"><span class="nav-icon">📋</span> الشروط والأحكام</button>
+                <button class="nav-item" data-tab="keys" onclick="navigate('/keys')"><span class="nav-icon">🔑</span> مفاتيح API</button>
+                <button class="nav-item" data-tab="tunnels" onclick="navigate('/tunnels')"><span class="nav-icon">🌐</span> الأنفاق النشطة</button>
+                <button class="nav-item" data-tab="connect" onclick="navigate('/connect')"><span class="nav-icon">🔗</span> اربط سكربتك</button>
+                <button class="nav-item" data-tab="settings" onclick="navigate('/settings')"><span class="nav-icon">⚙️</span> إعدادات الحساب</button>
+                <button class="nav-item" data-tab="support" onclick="navigate('/support')"><span class="nav-icon">💬</span> الدعم الفني</button>
+                <button class="nav-item" data-tab="terms" onclick="navigate('/terms')"><span class="nav-icon">📋</span> الشروط والأحكام</button>
             </nav>
             <div class="sidebar-footer">
                 <button class="nav-item danger" onclick="handleLogout()"><span class="nav-icon">🚪</span> تسجيل الخروج</button>
             </div>
         </aside>
-        <div class="sidebar-overlay" id="sidebar-overlay" onclick="toggleSidebar()"></div>
+        <div class="sidebar-overlay" id="sidebar-overlay" onclick="toggleSidebar(false)"></div>
 
         <main class="dashboard-main">
             <div class="dashboard-header">
                 <div style="display:flex;align-items:center;gap:16px">
-                    <button class="mobile-menu-btn" onclick="toggleSidebar()">☰</button>
+                    <button class="mobile-menu-btn" onclick="toggleSidebar(true)">☰</button>
                     <div>
                         <h1 id="page-title">البداية</h1>
                         <p id="page-subtitle">مرحباً بك في ZONE TUNNEL</p>
@@ -634,6 +667,7 @@ input,textarea,.code-block,.key-value,.modal-input{user-select:text}
                 </div>
             </div>
 
+            <!-- TAB: HOME -->
             <div class="tab-content" id="tab-home">
                 <div class="welcome-card">
                     <h2>💜 مرحباً بك في ZONE TUNNEL</h2>
@@ -649,9 +683,9 @@ input,textarea,.code-block,.key-value,.modal-input{user-select:text}
                     <div class="card-title">🚀 ابدأ الآن</div>
                     <div class="card-subtitle">اختر ما تريد فعله:</div>
                     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px">
-                        <button class="btn btn-primary" onclick="navigate('/KEYS')">🔑 إنشاء مفتاح API</button>
-                        <button class="btn btn-ghost" onclick="navigate('/TUNNELS')">🌐 إنشاء نفق جديد</button>
-                        <button class="btn btn-ghost" onclick="navigate('/CONNECT')">🔗 اربط سكربتك بنفق</button>
+                        <button class="btn btn-primary" onclick="navigate('/keys')">🔑 إنشاء مفتاح API</button>
+                        <button class="btn btn-ghost" onclick="navigate('/tunnels')">🌐 إنشاء نفق جديد</button>
+                        <button class="btn btn-ghost" onclick="navigate('/connect')">🔗 اربط سكربتك بنفق</button>
                     </div>
                 </div>
                 <div class="card">
@@ -664,11 +698,12 @@ input,textarea,.code-block,.key-value,.modal-input{user-select:text}
                         <li>شارك رابط النفق مع أي شخص ليصل لسكربتك</li>
                     </ol>
                     <div style="margin-top:16px">
-                        <button class="btn btn-ghost" onclick="navigate('/CONNECT')">📘 دليل الربط الكامل ←</button>
+                        <button class="btn btn-ghost" onclick="navigate('/connect')">📘 دليل الربط الكامل ←</button>
                     </div>
                 </div>
             </div>
 
+            <!-- TAB: KEYS -->
             <div class="tab-content" id="tab-keys">
                 <div class="card">
                     <div class="keys-header">
@@ -676,7 +711,7 @@ input,textarea,.code-block,.key-value,.modal-input{user-select:text}
                             <div class="card-title">🔑 مفاتيح API</div>
                             <div class="card-subtitle" style="margin:0">استخدم هذه المفاتيح لربط سكربتاتك بالمنصة</div>
                         </div>
-                        <button class="btn btn-primary" id="create-key-btn" onclick="openCreateKeyModal()" style="display:none">➕ إنشاء مفتاح جديد</button>
+                        <button class="btn btn-primary" id="create-key-btn" onclick="openCreateKeyModal()">➕ إنشاء مفتاح جديد</button>
                     </div>
                     <div id="keys-list"></div>
                 </div>
@@ -710,7 +745,7 @@ input,textarea,.code-block,.key-value,.modal-input{user-select:text}
                         <div class="settings-title">🐍 مثال بلغة Python</div>
 <pre class="code-block">import requests
 
-API_URL = "https://tradition-thriving-repair.ngrok-free.dev"
+API_URL = "https://pedigree-hankering-unmixable.ngrok-free.dev"
 API_KEY = "ضع_مفتاحك_هنا"
 
 headers = {
@@ -728,7 +763,7 @@ print(response.json())</pre>
 
                     <div class="settings-section">
                         <div class="settings-title">🌐 مثال بلغة JavaScript</div>
-<pre class="code-block">const API_URL = "http://node2.quaxly.com:25750";
+<pre class="code-block">const API_URL = "https://pedigree-hankering-unmixable.ngrok-free.dev";
 const API_KEY = "ضع_مفتاحك_هنا";
 
 fetch(API_URL + "/api/user/me", {
@@ -755,6 +790,7 @@ fetch(API_URL + "/api/user/me", {
                 </div>
             </div>
 
+            <!-- TAB: TUNNELS -->
             <div class="tab-content" id="tab-tunnels">
                 <div class="card">
                     <div class="keys-header">
@@ -768,8 +804,8 @@ fetch(API_URL + "/api/user/me", {
                 </div>
             </div>
 
+            <!-- TAB: CONNECT -->
             <div class="tab-content" id="tab-connect">
-
                 <div class="welcome-card">
                     <h2>🔗 اربط سكربتك بنفق — دليل كامل</h2>
                     <p>عندك سكربت محلي (Python / Node / أي شي) وتريد تربطه بالإنترنت عبر ZONE TUNNEL؟ هذا الدليل يشرح كل خطوة بالتفصيل.</p>
@@ -795,7 +831,7 @@ fetch(API_URL + "/api/user/me", {
 
                     <div class="alert alert-info" style="margin-top:20px">
                         <span class="alert-icon">💡</span>
-                        <div>العميل يشتغل بتقنية <strong>Long-Polling</strong> — يعني يسأل السيرفر كل فترة: "فيه طلبات جديدة؟" فلما يجي طلب، السيرفر يرد عليه، والعميل ينفّذه على سكربتك المحلي ويرجّع النتيجة. كل شي عبر HTTP عادي، ما يحتاج فتح بورتات أو إعدادات راوتر.</div>
+                        <div>العميل يشتغل بتقنية <strong>Long-Polling</strong> — يعني يسأل السيرفر كل فترة: "فيه طلبات جديدة؟" فلما يجي طلب، السيرفر يرد عليه، والعميل ينفّذه على سكربتك المحلي ويرجّع النتيجة. كل شي عبر HTTPS عادي، ما يحتاج فتح بورتات أو إعدادات راوتر.</div>
                     </div>
                 </div>
 
@@ -831,7 +867,7 @@ fetch(API_URL + "/api/user/me", {
                             <div><span style="color:var(--txt3)">Tunnel ID:  </span><span style="color:var(--cyanL)">1</span></div>
                             <div><span style="color:var(--txt3)">Token:      </span><span style="color:var(--cyanL)">tun_f5iLTIYUCW4GsTrHxGFhYRPx1sbk1EpBWrt7hA53QTs</span></div>
                             <div><span style="color:var(--txt3)">Local Port: </span><span style="color:var(--cyanL)">5000</span></div>
-                            <div><span style="color:var(--txt3)">Public URL: </span><span style="color:var(--cyanL)">http://node2.quaxly.com:25750/t/abc123/</span></div>
+                            <div><span style="color:var(--txt3)">Public URL: </span><span style="color:var(--cyanL)">https://.../t/abc123/</span></div>
                         </div>
                         <div class="alert alert-warning">
                             <span class="alert-icon">🔒</span>
@@ -891,13 +927,13 @@ HTTPServer(("0.0.0.0", 5000), Handler).serve_forever()</pre>
                             في Terminal <strong>ثالث</strong> (لا تغلق الأولين)، شغّل هذا الأمر. استبدل القيم باللي حصلت عليها من الخطوة 2:
                         </div>
                         <div class="tunnel-cmd-wrap">
-                            <pre class="tunnel-cmd">python zonetunnel.py --client http://node2.quaxly.com:25750 1 tun_xxxxxxxxxxxx 5000</pre>
-                            <button class="tunnel-cmd-copy" onclick="copyText('python zonetunnel.py --client http://node2.quaxly.com:25750 1 tun_xxxxxxxxxxxx 5000','📋 تم النسخ')">📋</button>
+                            <pre class="tunnel-cmd">python zonetunnel.py --client https://pedigree-hankering-unmixable.ngrok-free.dev 1 tun_xxxxxxxxxxxx 5000</pre>
+                            <button class="tunnel-cmd-copy" onclick="copyText('python zonetunnel.py --client https://pedigree-hankering-unmixable.ngrok-free.dev 1 tun_xxxxxxxxxxxx 5000','📋 تم النسخ')">📋</button>
                         </div>
                         <div style="background:rgba(0,0,0,.3);border-radius:12px;padding:16px;margin:14px 0;font-size:13px;line-height:2;color:var(--txt2)">
                             <div style="color:var(--purpleL);font-weight:700;margin-bottom:8px">📌 شرح الأمر:</div>
                             <div><span class="inline-code">--client</span> — يخبر السكربت أنك تشغّل العميل (لا السيرفر)</div>
-                            <div><span class="inline-code">http://node2.quaxly.com:25750</span> — عنوان سيرفر ZONE TUNNEL</div>
+                            <div><span class="inline-code">https://...</span> — عنوان سيرفر ZONE TUNNEL</div>
                             <div><span class="inline-code">1</span> — Tunnel ID</div>
                             <div><span class="inline-code">tun_xxx</span> — التوكن</div>
                             <div><span class="inline-code">5000</span> — المنفذ المحلي لسكربتك</div>
@@ -914,7 +950,7 @@ HTTPServer(("0.0.0.0", 5000), Handler).serve_forever()</pre>
                             افتح الرابط العام في أي متصفح — من أي جهاز في العالم:
                         </div>
                         <div class="key-value-wrapper" style="margin-top:10px">
-                            <div class="key-value">http://node2.quaxly.com:25750/t/{slug}/</div>
+                            <div class="key-value">https://pedigree-hankering-unmixable.ngrok-free.dev/t/{slug}/</div>
                         </div>
                         <div class="alert alert-success" style="margin-top:14px">
                             <span class="alert-icon">🎉</span>
@@ -944,7 +980,7 @@ zonetunnel.py — عميل ZONE TUNNEL مبسّط
 
 ملاحظات:
     - لا يحتاج أي مكتبة خارجية (يستخدم urllib من Python القياسية)
-    - يستخدم Long-Polling عبر HTTP — يعمل خلف أي جدار ناري
+    - يستخدم Long-Polling عبر HTTPS — يعمل خلف أي جدار ناري
 """
 
 import json
@@ -960,7 +996,7 @@ from http.client import HTTPConnection
 # ═══════════════════════════════════════════════════════
 # 🔧 الإعدادات — عدّلها من هنا فقط
 # ═══════════════════════════════════════════════════════
-API_URL    = "http://node2.quaxly.com:25750"
+API_URL    = "https://pedigree-hankering-unmixable.ngrok-free.dev"
 TUNNEL_ID  = 1
 TOKEN      = "tun_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
 LOCAL_HOST = "127.0.0.1"
@@ -1222,7 +1258,7 @@ if __name__ == "__main__":
 
                     <details class="faq-item">
                         <summary>هل يعمل على شبكات الشركات/الجدار الناري؟</summary>
-                        <div class="faq-answer">نعم، طالما يسمح بالخروج على HTTP (منفذ 25750 أو المنفذ المستخدم). كل الاتصالات عادية، ما يحتاج فتح أي بورت إضافي.</div>
+                        <div class="faq-answer">نعم، طالما يسمح بالخروج على HTTPS (منفذ 443). كل الاتصالات عادية على نفس المنفذ، ما يحتاج فتح أي بورت إضافي.</div>
                     </details>
 
                     <details class="faq-item">
@@ -1248,9 +1284,9 @@ if __name__ == "__main__":
                         </ul>
                     </div>
                 </div>
-
             </div>
 
+            <!-- TAB: SETTINGS -->
             <div class="tab-content" id="tab-settings">
                 <div class="card">
                     <div class="settings-section">
@@ -1310,6 +1346,7 @@ if __name__ == "__main__":
                 </div>
             </div>
 
+            <!-- TAB: SUPPORT -->
             <div class="tab-content" id="tab-support">
                 <div class="card support-card">
                     <div class="icon">💬</div>
@@ -1321,6 +1358,7 @@ if __name__ == "__main__":
                 </div>
             </div>
 
+            <!-- TAB: TERMS -->
             <div class="tab-content" id="tab-terms">
                 <div class="card">
                     <div class="card-title">📋 الشروط والأحكام</div>
@@ -1355,6 +1393,9 @@ if __name__ == "__main__":
     </div>
 </div>
 
+<!-- ═══════════════════════════════════════════════════════ -->
+<!-- PAGE: NOT FOUND -->
+<!-- ═══════════════════════════════════════════════════════ -->
 <div class="page" id="page-notfound">
     <div class="notfound-wrapper">
         <div class="notfound-card">
@@ -1370,6 +1411,9 @@ if __name__ == "__main__":
     </div>
 </div>
 
+<!-- ═══════════════════════════════════════════════════════ -->
+<!-- MODAL / TOAST / LOADING -->
+<!-- ═══════════════════════════════════════════════════════ -->
 <div class="modal-overlay" id="modal-overlay">
     <div class="modal" id="modal">
         <div class="modal-header">
@@ -1392,6 +1436,10 @@ if __name__ == "__main__":
 </div>
 
 <script>
+/* ═══════════════════════════════════════════════════════
+   ZONE TUNNEL — Main Script
+   ═══════════════════════════════════════════════════════ */
+
 (function() {
     document.addEventListener('contextmenu', e => {
         if (e.target.closest('input, textarea, .code-block, .key-value, .modal-input, .copyable')) return;
@@ -1404,14 +1452,34 @@ if __name__ == "__main__":
     });
 })();
 
-const API = "http://node2.quaxly.com:25750";
+const API = "https://pedigree-hankering-unmixable.ngrok-free.dev";
 
 let currentUser = null;
 let signupData = { firstName: '', lastName: '', email: '' };
 let resetData = { email: '', code: '' };
+let keyCache = {};
+const tunnelCache = {};
+let tunnelsPollTimer = null;
+let resendTimerInterval = null;
+let resetTimerInterval = null;
 
-document.getElementById('api-url-display').textContent = API;
+/* ── Init from localStorage ── */
+(function init() {
+    const savedSession = localStorage.getItem('zt_session');
+    const savedUser = localStorage.getItem('zt_user');
+    if (savedSession && savedUser) {
+        try { currentUser = JSON.parse(savedUser); }
+        catch(e) { currentUser = null; }
+    }
+})();
 
+/* ── DOM refs ── */
+const apiUrlDisplay = document.getElementById('api-url-display');
+if (apiUrlDisplay) apiUrlDisplay.textContent = API;
+
+/* ═══════════════════════════════════════════════════════
+   Core API Helper
+   ═══════════════════════════════════════════════════════ */
 async function api(endpoint, options = {}) {
     const token = localStorage.getItem('zt_session');
     let bodyData = {};
@@ -1455,6 +1523,73 @@ async function api(endpoint, options = {}) {
     return data;
 }
 
+/* ═══════════════════════════════════════════════════════
+   Utilities
+   ═══════════════════════════════════════════════════════ */
+function escapeHtml(s) {
+    if (s == null) return '';
+    return String(s)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+}
+
+function showToast(message, type = 'success') {
+    const toast = document.getElementById('toast');
+    const icon = document.getElementById('toast-icon');
+    const text = document.getElementById('toast-text');
+    icon.textContent = type === 'error' ? '❌' : '✅';
+    text.textContent = message;
+    toast.className = 'toast show ' + type;
+    clearTimeout(toast._timer);
+    toast._timer = setTimeout(() => {
+        toast.classList.remove('show');
+    }, 3200);
+}
+
+function setLoading(show, text) {
+    const el = document.getElementById('loading');
+    const t = document.getElementById('loading-text');
+    if (show) {
+        if (text) t.textContent = text;
+        el.classList.add('show');
+    } else {
+        el.classList.remove('show');
+    }
+}
+
+async function copyText(text, successMsg) {
+    try {
+        if (navigator.clipboard && window.isSecureContext) {
+            await navigator.clipboard.writeText(text);
+        } else {
+            const ta = document.createElement('textarea');
+            ta.value = text;
+            ta.style.position = 'fixed';
+            ta.style.opacity = '0';
+            document.body.appendChild(ta);
+            ta.select();
+            document.execCommand('copy');
+            document.body.removeChild(ta);
+        }
+        showToast(successMsg || '📋 تم النسخ');
+    } catch (e) {
+        showToast('فشل النسخ', 'error');
+    }
+}
+
+function formatBytes(b) {
+    if (b < 1024) return b + ' B';
+    if (b < 1024*1024) return (b/1024).toFixed(1) + ' KB';
+    if (b < 1024*1024*1024) return (b/1024/1024).toFixed(2) + ' MB';
+    return (b/1024/1024/1024).toFixed(2) + ' GB';
+}
+
+/* ═══════════════════════════════════════════════════════
+   Router
+   ═══════════════════════════════════════════════════════ */
 const ROUTES = {
     '/':              { page: 'landing' },
     '/login':         { page: 'login', auth: false },
@@ -1503,13 +1638,13 @@ function showPage(name) {
     window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
-let tunnelsPollTimer = null;
-
 function switchTab(tab) {
     document.querySelectorAll('.tab-content').forEach(t => t.classList.remove('active'));
     document.querySelectorAll('.nav-item[data-tab]').forEach(n => n.classList.remove('active'));
-    document.getElementById('tab-' + tab)?.classList.add('active');
-    document.querySelector('.nav-item[data-tab="' + tab + '"]')?.classList.add('active');
+    const tc = document.getElementById('tab-' + tab);
+    if (tc) tc.classList.add('active');
+    const nav = document.querySelector('.nav-item[data-tab="' + tab + '"]');
+    if (nav) nav.classList.add('active');
 
     const titles = TAB_TITLES[tab] || ['', ''];
     document.getElementById('page-title').textContent = titles[0];
@@ -1523,6 +1658,7 @@ function switchTab(tab) {
     if (tab === 'keys') loadKeys();
     if (tab === 'tunnels') { loadTunnels(); startTunnelsPolling(); }
     if (tab === 'home') loadStats();
+    if (tab === 'settings') populateSettings();
     if (window.innerWidth <= 900) toggleSidebar(false);
 }
 
@@ -1554,6 +1690,57 @@ function handleRoute() {
 
 window.addEventListener('hashchange', handleRoute);
 
+/* ═══════════════════════════════════════════════════════
+   Sidebar
+   ═══════════════════════════════════════════════════════ */
+function toggleSidebar(show) {
+    const sb = document.getElementById('sidebar');
+    const ov = document.getElementById('sidebar-overlay');
+    if (show === undefined) show = !sb.classList.contains('open');
+    if (show) { sb.classList.add('open'); ov.classList.add('show'); }
+    else { sb.classList.remove('open'); ov.classList.remove('show'); }
+}
+
+/* ═══════════════════════════════════════════════════════
+   User UI
+   ═══════════════════════════════════════════════════════ */
+function updateUserUI() {
+    if (!currentUser) return;
+    const first = currentUser.first_name || '';
+    const last = currentUser.last_name || '';
+    const fullName = (first + ' ' + last).trim() || 'المستخدم';
+    const initials = (first.charAt(0) || '؟') + (last.charAt(0) || '');
+
+    const avatarEl = document.getElementById('user-avatar');
+    const nameEl = document.getElementById('user-name-display');
+    const emailEl = document.getElementById('user-email-display');
+    if (avatarEl) avatarEl.textContent = initials || '؟';
+    if (nameEl) nameEl.textContent = fullName;
+    if (emailEl) emailEl.textContent = currentUser.email || '';
+}
+
+function populateSettings() {
+    if (!currentUser) return;
+    const fn = document.getElementById('settings-firstname');
+    const ln = document.getElementById('settings-lastname');
+    if (fn) fn.value = currentUser.first_name || '';
+    if (ln) ln.value = currentUser.last_name || '';
+
+    const idEl = document.getElementById('settings-user-id');
+    const emailEl = document.getElementById('settings-user-email');
+    const joinedEl = document.getElementById('settings-user-joined');
+    if (idEl) idEl.textContent = currentUser.id || '—';
+    if (emailEl) emailEl.textContent = currentUser.email || '—';
+    if (joinedEl) {
+        joinedEl.textContent = currentUser.created_at
+            ? new Date(currentUser.created_at).toLocaleString('ar-EG')
+            : '—';
+    }
+}
+
+/* ═══════════════════════════════════════════════════════
+   Modal
+   ═══════════════════════════════════════════════════════ */
 function openModal({ title, icon, bodyHTML, buttons }) {
     document.getElementById('modal-title').innerHTML =
         (icon ? '<span style="font-size:24px">' + icon + '</span> ' : '') + escapeHtml(title);
@@ -1589,6 +1776,491 @@ document.addEventListener('keydown', e => {
     if (e.key === 'Escape' && document.getElementById('modal-overlay').classList.contains('show')) closeModal();
 });
 
+function openConfirmModal({ title, icon, message, confirmLabel, confirmClass, onConfirm }) {
+    openModal({
+        title, icon,
+        bodyHTML: '<p>' + message + '</p>',
+        buttons: [
+            { label: 'إلغاء', className: 'btn-ghost' },
+            { label: confirmLabel || 'تأكيد', className: confirmClass || 'btn-danger', onClick: onConfirm }
+        ]
+    });
+}
+
+/* ═══════════════════════════════════════════════════════
+   LOGIN
+   ═══════════════════════════════════════════════════════ */
+async function handleLogin(event) {
+    event.preventDefault();
+    const email = document.getElementById('login-email').value.trim();
+    const password = document.getElementById('login-password').value;
+    const btn = document.getElementById('login-btn');
+    btn.disabled = true;
+    setLoading(true, 'جاري تسجيل الدخول...');
+    try {
+        const data = await api('/api/auth/login', { body: JSON.stringify({ email, password }) });
+        currentUser = data.user;
+        localStorage.setItem('zt_session', data.session_token);
+        localStorage.setItem('zt_user', JSON.stringify(data.user));
+        setLoading(false);
+        showToast('✅ مرحباً ' + (data.user.first_name || 'بك'));
+        navigate('/dashboard');
+    } catch (e) {
+        setLoading(false);
+        showToast('❌ ' + e.message, 'error');
+        btn.disabled = false;
+    }
+}
+
+/* ═══════════════════════════════════════════════════════
+   LOGOUT
+   ═══════════════════════════════════════════════════════ */
+function handleLogout() {
+    openConfirmModal({
+        title: 'تسجيل الخروج',
+        icon: '🚪',
+        message: 'هل تريد تسجيل الخروج من حسابك؟',
+        confirmLabel: '🚪 نعم، خروج',
+        confirmClass: 'btn-danger',
+        onConfirm: () => {
+            localStorage.removeItem('zt_session');
+            localStorage.removeItem('zt_user');
+            currentUser = null;
+            keyCache = {};
+            showToast('👋 تم تسجيل الخروج');
+            navigate('/login');
+        }
+    });
+}
+
+/* ═══════════════════════════════════════════════════════
+   SIGNUP STEP 1
+   ═══════════════════════════════════════════════════════ */
+async function handleSignupStep1(event) {
+    event.preventDefault();
+    const firstName = document.getElementById('signup-firstname').value.trim();
+    const lastName = document.getElementById('signup-lastname').value.trim();
+    const email = document.getElementById('signup-email').value.trim();
+
+    if (firstName.length < 2) return showToast('❌ الاسم قصير جداً', 'error');
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return showToast('❌ بريد غير صالح', 'error');
+
+    signupData = { firstName, lastName, email };
+
+    const btn = document.getElementById('signup-btn1');
+    btn.disabled = true;
+    setLoading(true, 'جاري إرسال كود التحقق...');
+    try {
+        await api('/api/auth/register/init', {
+            body: JSON.stringify({
+                first_name: firstName,
+                last_name: lastName,
+                email
+            })
+        });
+        setLoading(false);
+        document.getElementById('verify-email-display').textContent = email;
+        startResendTimer();
+        navigate('/verify');
+        btn.disabled = false;
+    } catch (e) {
+        setLoading(false);
+        showToast('❌ ' + e.message, 'error');
+        btn.disabled = false;
+    }
+}
+
+/* ═══════════════════════════════════════════════════════
+   VERIFY CODE — shared helper
+   ═══════════════════════════════════════════════════════ */
+function setupCodeInputs(containerId) {
+    const container = document.getElementById(containerId);
+    if (!container) return;
+    const inputs = container.querySelectorAll('.code-input');
+    inputs.forEach((inp, idx) => {
+        inp.addEventListener('input', () => {
+            inp.value = inp.value.replace(/[^0-9]/g, '');
+            inp.classList.toggle('filled', inp.value.length === 1);
+            if (inp.value && idx < inputs.length - 1) {
+                inputs[idx + 1].focus();
+            }
+        });
+        inp.addEventListener('keydown', e => {
+            if (e.key === 'Backspace' && !inp.value && idx > 0) {
+                inputs[idx - 1].focus();
+            }
+        });
+        inp.addEventListener('paste', e => {
+            e.preventDefault();
+            const paste = (e.clipboardData || window.clipboardData).getData('text');
+            const digits = paste.replace(/[^0-9]/g, '').slice(0, inputs.length);
+            digits.split('').forEach((d, i) => {
+                if (inputs[i]) {
+                    inputs[i].value = d;
+                    inputs[i].classList.add('filled');
+                }
+            });
+            const nextIdx = Math.min(digits.length, inputs.length - 1);
+            if (inputs[nextIdx]) inputs[nextIdx].focus();
+        });
+    });
+}
+
+function getCode(containerId) {
+    const container = document.getElementById(containerId);
+    if (!container) return '';
+    return Array.from(container.querySelectorAll('.code-input'))
+        .map(i => i.value || '')
+        .join('');
+}
+
+function clearCode(containerId) {
+    const container = document.getElementById(containerId);
+    if (!container) return;
+    container.querySelectorAll('.code-input').forEach(i => {
+        i.value = '';
+        i.classList.remove('filled');
+    });
+}
+
+function startResendTimer() {
+    const btn = document.getElementById('resend-btn');
+    const timerEl = document.getElementById('resend-timer');
+    if (!btn || !timerEl) return;
+    let sec = 60;
+    btn.disabled = true;
+    timerEl.textContent = sec;
+    clearInterval(resendTimerInterval);
+    resendTimerInterval = setInterval(() => {
+        sec--;
+        timerEl.textContent = sec;
+        if (sec <= 0) {
+            clearInterval(resendTimerInterval);
+            btn.disabled = false;
+            btn.innerHTML = 'إعادة إرسال الكود';
+        }
+    }, 1000);
+}
+
+async function handleVerifyCode() {
+    const code = getCode('verify-code-inputs');
+    if (code.length !== 6) return showToast('❌ أدخل الكود كاملاً (6 أرقام)', 'error');
+
+    const btn = document.getElementById('verify-btn');
+    btn.disabled = true;
+    setLoading(true, 'جاري التحقق...');
+    try {
+        await api('/api/auth/register/verify', {
+            body: JSON.stringify({
+                email: signupData.email,
+                code
+            })
+        });
+        setLoading(false);
+        showToast('✅ تم التحقق من البريد');
+        navigate('/password');
+        btn.disabled = false;
+    } catch (e) {
+        setLoading(false);
+        showToast('❌ ' + e.message, 'error');
+        btn.disabled = false;
+    }
+}
+
+async function handleResendCode() {
+    setLoading(true, 'جاري إعادة الإرسال...');
+    try {
+        await api('/api/auth/register/init', {
+            body: JSON.stringify({
+                first_name: signupData.firstName,
+                last_name: signupData.lastName,
+                email: signupData.email
+            })
+        });
+        setLoading(false);
+        showToast('📧 تم إرسال كود جديد');
+        clearCode('verify-code-inputs');
+        startResendTimer();
+    } catch (e) {
+        setLoading(false);
+        showToast('❌ ' + e.message, 'error');
+    }
+}
+
+/* ═══════════════════════════════════════════════════════
+   PASSWORD STRENGTH — shared
+   ═══════════════════════════════════════════════════════ */
+function calcStrength(pw) {
+    if (!pw) return { score: 0, label: '—', cls: '' };
+    let score = 0;
+    if (pw.length >= 8) score++;
+    if (pw.length >= 12) score++;
+    if (/[A-Z]/.test(pw) && /[a-z]/.test(pw)) score++;
+    if (/[0-9]/.test(pw) && /[^A-Za-z0-9]/.test(pw)) score++;
+    if (pw.length < 6) score = Math.min(score, 1);
+    let label, cls;
+    if (score <= 1) { label = 'ضعيفة'; cls = 'weak'; }
+    else if (score === 2) { label = 'متوسطة'; cls = 'medium'; }
+    else { label = 'قوية'; cls = 'strong'; }
+    return { score, label, cls };
+}
+
+function renderStrengthBars(pw, barPrefix, labelId) {
+    const res = calcStrength(pw);
+    for (let i = 1; i <= 4; i++) {
+        const bar = document.getElementById(barPrefix + i);
+        if (!bar) continue;
+        bar.classList.remove('active', 'weak', 'medium', 'strong');
+        if (i <= res.score) {
+            bar.classList.add('active', res.cls);
+        }
+    }
+    const label = document.getElementById(labelId);
+    if (label) {
+        label.textContent = res.label;
+        label.classList.remove('weak', 'medium', 'strong');
+        if (res.cls) label.classList.add(res.cls);
+    }
+}
+
+function updatePasswordStrength() {
+    const pw = document.getElementById('signup-password').value;
+    renderStrengthBars(pw, 'bar-', 'strength-label');
+}
+
+function updateResetStrength() {
+    const pw = document.getElementById('reset-password1').value;
+    renderStrengthBars(pw, 'rbar-', 'reset-strength-label');
+}
+
+function checkPasswordMatch() {
+    const p1 = document.getElementById('signup-password').value;
+    const p2 = document.getElementById('signup-password2').value;
+    const err = document.getElementById('password-match-error');
+    const btn = document.getElementById('signup-final-btn');
+    const match = p1 && p2 && p1 === p2 && p1.length >= 8;
+    if (err) err.classList.toggle('show', p2 && p1 !== p2);
+    if (btn) btn.disabled = !match;
+    return match;
+}
+
+function checkResetMatch() {
+    const p1 = document.getElementById('reset-password1').value;
+    const p2 = document.getElementById('reset-password2').value;
+    const err = document.getElementById('reset-match-error');
+    const btn = document.getElementById('reset-btn');
+    const match = p1 && p2 && p1 === p2 && p1.length >= 8;
+    if (err) err.classList.toggle('show', p2 && p1 !== p2);
+    if (btn) btn.disabled = !match;
+    return match;
+}
+
+/* ═══════════════════════════════════════════════════════
+   CREATE PASSWORD (final signup step)
+   ═══════════════════════════════════════════════════════ */
+async function handleCreatePassword(event) {
+    event.preventDefault();
+    if (!checkPasswordMatch()) return showToast('❌ كلمتا المرور غير متطابقتين', 'error');
+    const password = document.getElementById('signup-password').value;
+
+    const btn = document.getElementById('signup-final-btn');
+    btn.disabled = true;
+    setLoading(true, 'جاري إنشاء الحساب...');
+    try {
+        const data = await api('/api/auth/register/finalize', {
+            body: JSON.stringify({
+                email: signupData.email,
+                password
+            })
+        });
+        setLoading(false);
+        if (data.session_token && data.user) {
+            currentUser = data.user;
+            localStorage.setItem('zt_session', data.session_token);
+            localStorage.setItem('zt_user', JSON.stringify(data.user));
+        }
+        showToast('🎉 تم إنشاء الحساب بنجاح');
+        navigate('/welcome');
+    } catch (e) {
+        setLoading(false);
+        showToast('❌ ' + e.message, 'error');
+        btn.disabled = false;
+    }
+}
+
+/* ═══════════════════════════════════════════════════════
+   FORGOT PASSWORD
+   ═══════════════════════════════════════════════════════ */
+async function handleForgotPassword(event) {
+    event.preventDefault();
+    const email = document.getElementById('forgot-email').value.trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return showToast('❌ بريد غير صالح', 'error');
+
+    resetData.email = email;
+    const btn = document.getElementById('forgot-btn');
+    btn.disabled = true;
+    setLoading(true, 'جاري إرسال كود الاستعادة...');
+    try {
+        await api('/api/auth/password/forgot', { body: JSON.stringify({ email }) });
+        setLoading(false);
+        document.getElementById('reset-email-display').textContent = email;
+        startResetTimer();
+        navigate('/reset');
+        btn.disabled = false;
+    } catch (e) {
+        setLoading(false);
+        showToast('❌ ' + e.message, 'error');
+        btn.disabled = false;
+    }
+}
+
+function startResetTimer() {
+    const btn = document.getElementById('reset-resend-btn');
+    const timerEl = document.getElementById('reset-timer');
+    if (!btn || !timerEl) return;
+    let sec = 60;
+    btn.disabled = true;
+    timerEl.textContent = sec;
+    btn.innerHTML = 'إعادة إرسال الكود (<span id="reset-timer">' + sec + '</span> ث)';
+    clearInterval(resetTimerInterval);
+    resetTimerInterval = setInterval(() => {
+        sec--;
+        const t = document.getElementById('reset-timer');
+        if (t) t.textContent = sec;
+        if (sec <= 0) {
+            clearInterval(resetTimerInterval);
+            btn.disabled = false;
+            btn.textContent = 'إعادة إرسال الكود';
+        }
+    }, 1000);
+}
+
+async function handleForgotResend() {
+    if (!resetData.email) return showToast('❌ البريد غير محدد', 'error');
+    setLoading(true, 'جاري إعادة الإرسال...');
+    try {
+        await api('/api/auth/password/forgot', { body: JSON.stringify({ email: resetData.email }) });
+        setLoading(false);
+        showToast('📧 تم إرسال كود جديد');
+        clearCode('reset-code-inputs');
+        startResetTimer();
+    } catch (e) {
+        setLoading(false);
+        showToast('❌ ' + e.message, 'error');
+    }
+}
+
+async function handleResetCodeNext() {
+    const code = getCode('reset-code-inputs');
+    if (code.length !== 6) return showToast('❌ أدخل الكود كاملاً (6 أرقام)', 'error');
+
+    resetData.code = code;
+    const btn = document.getElementById('reset-code-btn');
+    btn.disabled = true;
+    setLoading(true, 'جاري التحقق من الكود...');
+    try {
+        await api('/api/auth/password/verify', {
+            body: JSON.stringify({
+                email: resetData.email,
+                code
+            })
+        });
+        setLoading(false);
+        showToast('✅ الكود صحيح');
+        navigate('/reset-password');
+        btn.disabled = false;
+    } catch (e) {
+        setLoading(false);
+        showToast('❌ ' + e.message, 'error');
+        btn.disabled = false;
+    }
+}
+
+async function handleResetPassword(event) {
+    event.preventDefault();
+    if (!checkResetMatch()) return showToast('❌ كلمتا المرور غير متطابقتين', 'error');
+    const password = document.getElementById('reset-password1').value;
+
+    const btn = document.getElementById('reset-btn');
+    btn.disabled = true;
+    setLoading(true, 'جاري إعادة تعيين كلمة المرور...');
+    try {
+        await api('/api/auth/password/reset', {
+            body: JSON.stringify({
+                email: resetData.email,
+                code: resetData.code,
+                password
+            })
+        });
+        setLoading(false);
+        showToast('✅ تم تغيير كلمة المرور');
+        navigate('/reset-success');
+        btn.disabled = false;
+    } catch (e) {
+        setLoading(false);
+        showToast('❌ ' + e.message, 'error');
+        btn.disabled = false;
+    }
+}
+
+/* ═══════════════════════════════════════════════════════
+   KEYS — Load / Create / Delete / Regenerate
+   ═══════════════════════════════════════════════════════ */
+async function loadKeys() {
+    const list = document.getElementById('keys-list');
+    if (!list) return;
+    list.innerHTML = '<div style="text-align:center;padding:40px;color:var(--txt2)">⏳ جاري التحميل...</div>';
+
+    try {
+        const data = await api('/api/keys/list');
+        const keys = data.keys || [];
+        if (!keys.length) {
+            list.innerHTML = '<div class="empty-state">' +
+                '<div class="icon">🔑</div>' +
+                '<h3>لا توجد مفاتيح بعد</h3>' +
+                '<p>أنشئ أول مفتاح API للبدء بربط سكربتاتك بالمنصة</p>' +
+                '<button class="btn btn-primary" onclick="openCreateKeyModal()">➕ إنشاء مفتاح جديد</button>' +
+                '</div>';
+            return;
+        }
+        list.innerHTML = keys.map(k => renderKeyItem(k)).join('');
+        keys.forEach(k => { if (k.key_value) keyCache[k.id] = k.key_value; });
+    } catch (e) {
+        list.innerHTML = '<div class="empty-state">' +
+            '<div class="icon">❌</div>' +
+            '<h3>خطأ في التحميل</h3>' +
+            '<p>' + escapeHtml(e.message) + '</p>' +
+            '<button class="btn btn-primary" onclick="loadKeys()">🔄 إعادة المحاولة</button>' +
+            '</div>';
+    }
+}
+
+function renderKeyItem(k) {
+    const value = k.key_value || keyCache[k.id] || '';
+    const masked = value ? (value.slice(0, 10) + '••••••••••••' + value.slice(-6)) : '••••••••••••';
+    const created = k.created_at ? new Date(k.created_at).toLocaleString('ar-EG') : '—';
+    const lastUsed = k.last_used ? new Date(k.last_used).toLocaleString('ar-EG') : 'لم يستخدم بعد';
+
+    return '<div class="key-item" data-key-id="' + k.id + '">' +
+        '<div class="key-header">' +
+            '<div class="key-name">🔑 ' + escapeHtml(k.name || 'مفتاح بدون اسم') + '</div>' +
+            '<div class="key-status">● نشط</div>' +
+        '</div>' +
+        '<div class="key-value-wrapper">' +
+            '<div class="key-value" title="' + escapeHtml(value || masked) + '">' + escapeHtml(masked) + '</div>' +
+            '<div class="key-actions">' +
+                (value ? '<button class="icon-btn" title="نسخ المفتاح" onclick="copyText(\'' + escapeHtml(value).replace(/'/g, "\\'") + '\', \'📋 تم نسخ المفتاح\')">📋</button>' : '') +
+                '<button class="icon-btn" title="إعادة إنشاء" onclick="openRegenerateKeyModal(' + k.id + ', \'' + escapeHtml(k.name || '').replace(/'/g, "\\'") + '\')">🔄</button>' +
+                '<button class="icon-btn" title="حذف" onclick="openDeleteKeyModal(' + k.id + ', \'' + escapeHtml(k.name || '').replace(/'/g, "\\'") + '\')">🗑️</button>' +
+            '</div>' +
+        '</div>' +
+        '<div class="key-meta">' +
+            '<span>📅 أُنشئ: ' + created + '</span>' +
+            '<span>⏱️ آخر استخدام: ' + lastUsed + '</span>' +
+        '</div>' +
+    '</div>';
+}
+
 function openCreateKeyModal() {
     openModal({
         title: 'إنشاء مفتاح API جديد',
@@ -1613,21 +2285,30 @@ async function confirmCreateKey() {
         const data = await api('/api/keys', { body: JSON.stringify({ name }) });
         setLoading(false);
         showToast('✅ تم إنشاء المفتاح');
-        keyCache[data.key.id] = data.key.key_value;
+        if (data?.key?.key_value) {
+            keyCache[data.key.id] = data.key.key_value;
+            openShowKeyModal(data.key.key_value, data.key.name || name);
+        }
         await loadKeys();
+        loadStats();
     } catch (e) {
         setLoading(false);
         showToast('❌ ' + e.message, 'error');
     }
 }
 
-function openConfirmModal({ title, icon, message, confirmLabel, confirmClass, onConfirm }) {
+function openShowKeyModal(keyValue, keyName) {
     openModal({
-        title, icon,
-        bodyHTML: '<p>' + message + '</p>',
+        title: 'تم إنشاء المفتاح!',
+        icon: '✅',
+        bodyHTML:
+            '<p style="margin-bottom:14px">احفظ هذا المفتاح في مكان آمن. لن تراه مرة أخرى.</p>' +
+            '<div class="modal-input-wrap" style="background:rgba(6,182,212,.08);border-color:rgba(6,182,212,.3)">' +
+                '<input type="text" class="modal-input ltr" id="modal-new-key" value="' + escapeHtml(keyValue) + '" readonly>' +
+            '</div>',
         buttons: [
-            { label: 'إلغاء', className: 'btn-ghost' },
-            { label: confirmLabel || 'تأكيد', className: confirmClass || 'btn-danger', onClick: onConfirm }
+            { label: '📋 نسخ', className: 'btn-ghost', close: false, onClick: () => copyText(keyValue, '📋 تم نسخ المفتاح') },
+            { label: 'تم، فهمت', className: 'btn-primary' }
         ]
     });
 }
@@ -1699,24 +2380,9 @@ async function confirmRegenerateKey(keyId) {
     }
 }
 
-function openShowKeyModal(keyValue, keyName) {
-    openModal({
-        title: 'تم إنشاء المفتاح!',
-        icon: '✅',
-        bodyHTML:
-            '<p style="margin-bottom:14px">احفظ هذا المفتاح في مكان آمن.</p>' +
-            '<div class="modal-input-wrap" style="background:rgba(6,182,212,.08);border-color:rgba(6,182,212,.3)">' +
-                '<input type="text" class="modal-input ltr" id="modal-new-key" value="' + escapeHtml(keyValue) + '" readonly>' +
-            '</div>',
-        buttons: [
-            { label: '📋 نسخ', className: 'btn-ghost', close: false, onClick: () => copyText(keyValue, '📋 تم نسخ المفتاح') },
-            { label: 'تم، فهمت', className: 'btn-primary' }
-        ]
-    });
-}
-
-const tunnelCache = {};
-
+/* ═══════════════════════════════════════════════════════
+   TUNNELS
+   ═══════════════════════════════════════════════════════ */
 function openCreateTunnelModal() {
     openModal({
         title: 'إنشاء نفق جديد',
@@ -1751,6 +2417,7 @@ async function confirmCreateTunnel() {
         setLoading(false);
         showToast('🌐 تم إنشاء النفق');
         await loadTunnels();
+        loadStats();
         if (data.tunnel) {
             openShowTunnelModal(data.tunnel, data.instructions);
         }
@@ -1761,7 +2428,7 @@ async function confirmCreateTunnel() {
 }
 
 function openShowTunnelModal(tunnel, instructions) {
-    const cmd = instructions?.step2 || `python zonetunnel.py --client ${API} ${tunnel.id} ${tunnel.token} ${tunnel.local_port || 5000}`;
+    const cmd = instructions?.step2 || `python zonetunnel.py --client ${API} ${tunnel.id} ${tunnel.token || tunnel.tunnel_token || 'tun_xxx'} ${tunnel.local_port || 5000}`;
     openModal({
         title: 'النفق جاهز!',
         icon: '🌐',
@@ -1771,7 +2438,7 @@ function openShowTunnelModal(tunnel, instructions) {
                 '<input type="text" class="modal-input ltr" id="modal-tunnel-cmd" value="' + escapeHtml(cmd) + '" readonly>' +
             '</div>' +
             '<div class="modal-hint">💡 شغّل سكربتك على المنفذ <strong style="color:var(--cyanL)">' + (tunnel.local_port || 5000) + '</strong>.</div>' +
-            '<div class="modal-hint" style="margin-top:6px">🔗 الرابط: <span style="direction:ltr;display:inline-block;color:var(--cyanL)">' + escapeHtml(tunnel.public_url) + '</span></div>',
+            '<div class="modal-hint" style="margin-top:6px">🔗 الرابط: <span style="direction:ltr;display:inline-block;color:var(--cyanL)">' + escapeHtml(tunnel.public_url || tunnel.url || '') + '</span></div>',
         buttons: [
             { label: '📋 نسخ الأمر', className: 'btn-ghost', close: false, onClick: () => copyText(cmd, '📋 تم نسخ الأمر') },
             { label: 'تم', className: 'btn-primary' }
@@ -1786,7 +2453,8 @@ async function loadTunnels() {
 
     try {
         const data = await api('/api/tunnels/list');
-        if (!data.tunnels.length) {
+        const tunnels = data.tunnels || [];
+        if (!tunnels.length) {
             list.innerHTML = '<div class="empty-state">' +
                 '<div class="icon">🌐</div>' +
                 '<h3>لا توجد أنفاق بعد</h3>' +
@@ -1795,8 +2463,8 @@ async function loadTunnels() {
                 '</div>';
             return;
         }
-        list.innerHTML = data.tunnels.map(t => renderTunnelItem(t)).join('');
-        data.tunnels.forEach(t => { tunnelCache[t.id] = t; });
+        list.innerHTML = tunnels.map(t => renderTunnelItem(t)).join('');
+        tunnels.forEach(t => { tunnelCache[t.id] = t; });
     } catch (e) {
         list.innerHTML = '<div class="empty-state">' +
             '<div class="icon">❌</div>' +
@@ -1808,13 +2476,15 @@ async function loadTunnels() {
 }
 
 function renderTunnelItem(t) {
-    const isOnline = t.is_online === 1;
+    const isOnline = t.is_online === 1 || t.is_online === true;
     const dotClass = isOnline ? 'online' : 'offline';
     const badgeClass = isOnline ? 'online' : 'offline';
     const badgeText = isOnline ? '● متصل' : '○ غير متصل';
-    const cmd = `python zonetunnel.py --client ${API} ${t.id} ${t.tunnel_token || tunnelCache[t.id]?.tunnel_token || 'tun_xxx'} ${t.local_port || 5000}`;
+    const token = t.tunnel_token || t.token || tunnelCache[t.id]?.tunnel_token || 'tun_xxx';
+    const cmd = `python zonetunnel.py --client ${API} ${t.id} ${token} ${t.local_port || 5000}`;
     const connected = t.connected_at ? new Date(t.connected_at).toLocaleString('ar-EG') : '—';
     const sinceSeen = t.seconds_since_seen != null ? t.seconds_since_seen + ' ث' : '—';
+    const url = t.url || t.public_url || '';
 
     return '<div class="tunnel-item" data-tunnel-id="' + t.id + '">' +
         '<div class="tunnel-header">' +
@@ -1822,11 +2492,11 @@ function renderTunnelItem(t) {
             '<div class="tunnel-status-badge ' + badgeClass + '">' + badgeText + '</div>' +
         '</div>' +
         '<div class="tunnel-url-wrapper">' +
-            '<div class="tunnel-url">' + escapeHtml(t.url || t.public_url || '') + '</div>' +
+            '<div class="tunnel-url">' + escapeHtml(url) + '</div>' +
             '<div class="key-actions">' +
-                '<button class="icon-btn" title="نسخ الرابط" onclick="copyText(\'' + escapeHtml(t.url || t.public_url || '') + '\', \'📋 تم نسخ الرابط\')">📋</button>' +
-                '<button class="icon-btn" title="فتح" onclick="window.open(\'' + escapeHtml(t.url || t.public_url || '') + '\',\'_blank\')">🔗</button>' +
-                '<button class="icon-btn" title="حذف" onclick="openDeleteTunnelModal(' + t.id + ', \'' + escapeHtml(t.name).replace(/'/g,"\\'") + '\')">🗑️</button>' +
+                '<button class="icon-btn" title="نسخ الرابط" onclick="copyText(\'' + escapeHtml(url).replace(/'/g, "\\'") + '\', \'📋 تم نسخ الرابط\')">📋</button>' +
+                '<button class="icon-btn" title="فتح" onclick="window.open(\'' + escapeHtml(url).replace(/'/g, "\\'") + '\',\'_blank\')">🔗</button>' +
+                '<button class="icon-btn" title="حذف" onclick="openDeleteTunnelModal(' + t.id + ', \'' + escapeHtml(t.name || '').replace(/'/g, "\\'") + '\')">🗑️</button>' +
             '</div>' +
         '</div>' +
         '<div class="tunnel-meta">' +
@@ -1842,24 +2512,17 @@ function renderTunnelItem(t) {
             '<summary style="cursor:pointer;color:var(--purpleL);font-size:13px;font-weight:600;user-select:none">▶ عرض أمر التشغيل</summary>' +
             '<div class="tunnel-cmd-wrap">' +
                 '<pre class="tunnel-cmd">' + escapeHtml(cmd) + '</pre>' +
-                '<button class="tunnel-cmd-copy" onclick="copyText(\'' + escapeHtml(cmd).replace(/'/g,"\\'") + '\', \'📋 تم نسخ الأمر\')">📋 نسخ</button>' +
+                '<button class="tunnel-cmd-copy" onclick="copyText(\'' + escapeHtml(cmd).replace(/'/g, "\\'") + '\', \'📋 تم نسخ الأمر\')">📋 نسخ</button>' +
             '</div>' +
         '</details>' +
     '</div>';
-}
-
-function formatBytes(b) {
-    if (b < 1024) return b + ' B';
-    if (b < 1024*1024) return (b/1024).toFixed(1) + ' KB';
-    if (b < 1024*1024*1024) return (b/1024/1024).toFixed(2) + ' MB';
-    return (b/1024/1024/1024).toFixed(2) + ' GB';
 }
 
 function openDeleteTunnelModal(tid, name) {
     openConfirmModal({
         title: 'حذف النفق؟',
         icon: '🗑️',
-        message: 'هل أنت متأكد من حذف النفق <strong style="color:var(--purpleL)">' + escapeHtml(name) + '</strong>؟',
+        message: 'هل أنت متأكد من حذف النفق <strong style="color:var(--purpleL)">' + escapeHtml(name) + '</strong>؟<br><br><span style="color:var(--red);font-size:13px">سيتم إيقاف النفق فوراً ولا يمكن التراجع.</span>',
         confirmLabel: '🗑️ نعم، احذف',
         onConfirm: () => confirmDeleteTunnel(tid)
     });
@@ -1892,552 +2555,166 @@ function startTunnelsPolling() {
     }, 8000);
 }
 
-async function handleLogin(event) {
-    event.preventDefault();
-    const email = document.getElementById('login-email').value.trim();
-    const password = document.getElementById('login-password').value;
-    const btn = document.getElementById('login-btn');
-    btn.disabled = true;
-    setLoading(true, 'جاري تسجيل الدخول...');
-    try {
-        const data = await api('/api/auth/login', { body: JSON.stringify({ email, password }) });
-        currentUser = data.user;
-        localStorage.setItem('zt_session', data.session_token);
-        localStorage.setItem('zt_user', JSON.stringify(data.user));
-        setLoading(false);
-        showToast('✅ مرحباً ' + data.user.first_name);
-        navigate('/dashboard');
-    } catch (e) {
-        setLoading(false);
-        showToast('❌ ' + e.message, 'error');
-        btn.disabled = false;
-    }
-}
-
-/* ═══════════════════════════════════════════════════════════════
-   استكمال السكربت (Forgot Password, Signup, Verify, Reset, Dashboard Helpers)
-   — نفس المنطق الأصلي، وكل الإشارات إلى API محدّثة إلى http://node2.quaxly.com:25750
-   ═══════════════════════════════════════════════════════════════ */
-
-async function handleForgotPassword(event) {
-    event.preventDefault();
-    const email = document.getElementById('forgot-email').value.trim();
-    const btn = document.getElementById('forgot-btn');
-    btn.disabled = true;
-    setLoading(true, 'جاري إرسال الكود...');
-    try {
-        await api('/api/auth/forgot', { body: JSON.stringify({ email }) });
-        setLoading(false);
-        resetData.email = email;
-        document.getElementById('reset-email-display').textContent = email;
-        navigate('/reset');
-        startResetTimer();
-        setupCodeInputs('reset-code-inputs');
-    } catch (e) {
-        setLoading(false);
-        showToast('❌ ' + e.message, 'error');
-        btn.disabled = false;
-    }
-}
-
-async function handleForgotResend() {
-    setLoading(true, 'جاري إعادة الإرسال...');
-    try {
-        await api('/api/auth/forgot', { body: JSON.stringify({ email: resetData.email }) });
-        setLoading(false);
-        showToast('✅ تم إعادة إرسال الكود');
-        startResetTimer();
-    } catch (e) {
-        setLoading(false);
-        showToast('❌ ' + e.message, 'error');
-    }
-}
-
-function startResetTimer() {
-    const btn = document.getElementById('reset-resend-btn');
-    const span = document.getElementById('reset-timer');
-    let t = 60;
-    btn.disabled = true;
-    span.textContent = t;
-    const iv = setInterval(() => {
-        t--;
-        span.textContent = t;
-        if (t <= 0) { clearInterval(iv); btn.disabled = false; }
-    }, 1000);
-}
-
-function getCode(inputsId) {
-    const inputs = document.querySelectorAll('#' + inputsId + ' .code-input');
-    return Array.from(inputs).map(i => i.value).join('');
-}
-
-function setupCodeInputs(containerId) {
-    const inputs = document.querySelectorAll('#' + containerId + ' .code-input');
-    inputs.forEach((inp, idx) => {
-        inp.value = '';
-        inp.classList.remove('filled');
-        inp.oninput = () => {
-            if (inp.value.length === 1) {
-                inp.classList.add('filled');
-                if (idx < inputs.length - 1) inputs[idx + 1].focus();
-            } else {
-                inp.classList.remove('filled');
-            }
-        };
-        inp.onkeydown = (e) => {
-            if (e.key === 'Backspace' && !inp.value && idx > 0) inputs[idx - 1].focus();
-        };
-        inp.onpaste = (e) => {
-            e.preventDefault();
-            const txt = (e.clipboardData || window.clipboardData).getData('text').trim();
-            const digits = txt.replace(/\D/g, '').slice(0, inputs.length);
-            digits.split('').forEach((d, i) => { if (inputs[i]) { inputs[i].value = d; inputs[i].classList.add('filled'); } });
-            if (digits.length) inputs[Math.min(digits.length, inputs.length - 1)].focus();
-        };
-    });
-}
-
-async function handleResetCodeNext() {
-    const code = getCode('reset-code-inputs');
-    if (code.length !== 6) return showToast('❌ أدخل الكود كاملاً (6 أرقام)', 'error');
-    setLoading(true, 'جاري التحقق...');
-    try {
-        await api('/api/auth/verify-reset', { body: JSON.stringify({ email: resetData.email, code }) });
-        setLoading(false);
-        resetData.code = code;
-        navigate('/reset-password');
-    } catch (e) {
-        setLoading(false);
-        showToast('❌ ' + e.message, 'error');
-    }
-}
-
-function updateResetStrength() {
-    const pwd = document.getElementById('reset-password1').value;
-    updateStrengthBars(pwd, 'rbar-', 'reset-strength-label');
-    checkResetMatch();
-}
-
-function checkResetMatch() {
-    const p1 = document.getElementById('reset-password1').value;
-    const p2 = document.getElementById('reset-password2').value;
-    const err = document.getElementById('reset-match-error');
-    const btn = document.getElementById('reset-btn');
-    const match = p1.length >= 8 && p1 === p2;
-    err.classList.toggle('show', p2.length > 0 && p1 !== p2);
-    btn.disabled = !match;
-}
-
-async function handleResetPassword(event) {
-    event.preventDefault();
-    const p1 = document.getElementById('reset-password1').value;
-    const p2 = document.getElementById('reset-password2').value;
-    if (p1 !== p2) return showToast('❌ كلمتا المرور غير متطابقتين', 'error');
-    setLoading(true, 'جاري إعادة التعيين...');
-    try {
-        await api('/api/auth/reset-password', {
-            body: JSON.stringify({ email: resetData.email, code: resetData.code, new_password: p1 })
-        });
-        setLoading(false);
-        navigate('/reset-success');
-    } catch (e) {
-        setLoading(false);
-        showToast('❌ ' + e.message, 'error');
-    }
-}
-
-async function handleSignupStep1(event) {
-    event.preventDefault();
-    const firstName = document.getElementById('signup-firstname').value.trim();
-    const lastName = document.getElementById('signup-lastname').value.trim();
-    const email = document.getElementById('signup-email').value.trim();
-    if (firstName.length < 2) return showToast('❌ الاسم قصير جداً', 'error');
-    setLoading(true, 'جاري إرسال كود التحقق...');
-    try {
-        await api('/api/auth/register', { body: JSON.stringify({ first_name: firstName, last_name: lastName, email }) });
-        setLoading(false);
-        signupData = { firstName, lastName, email };
-        document.getElementById('verify-email-display').textContent = email;
-        navigate('/verify');
-        startVerifyTimer();
-        setupCodeInputs('verify-code-inputs');
-    } catch (e) {
-        setLoading(false);
-        showToast('❌ ' + e.message, 'error');
-    }
-}
-
-function startVerifyTimer() {
-    const btn = document.getElementById('resend-btn');
-    const span = document.getElementById('resend-timer');
-    let t = 60;
-    btn.disabled = true;
-    span.textContent = t;
-    const iv = setInterval(() => {
-        t--;
-        span.textContent = t;
-        if (t <= 0) { clearInterval(iv); btn.disabled = false; }
-    }, 1000);
-}
-
-async function handleResendCode() {
-    setLoading(true, 'جاري إعادة الإرسال...');
-    try {
-        await api('/api/auth/register', {
-            body: JSON.stringify({ first_name: signupData.firstName, last_name: signupData.lastName, email: signupData.email })
-        });
-        setLoading(false);
-        showToast('✅ تم إعادة إرسال الكود');
-        startVerifyTimer();
-    } catch (e) {
-        setLoading(false);
-        showToast('❌ ' + e.message, 'error');
-    }
-}
-
-async function handleVerifyCode() {
-    const code = getCode('verify-code-inputs');
-    if (code.length !== 6) return showToast('❌ أدخل الكود كاملاً (6 أرقام)', 'error');
-    setLoading(true, 'جاري التحقق...');
-    try {
-        await api('/api/auth/verify', { body: JSON.stringify({ email: signupData.email, code }) });
-        setLoading(false);
-        navigate('/password');
-    } catch (e) {
-        setLoading(false);
-        showToast('❌ ' + e.message, 'error');
-    }
-}
-
-function updatePasswordStrength() {
-    const pwd = document.getElementById('signup-password').value;
-    updateStrengthBars(pwd, 'bar-', 'strength-label');
-    checkPasswordMatch();
-}
-
-function updateStrengthBars(pwd, prefix, labelId) {
-    let score = 0;
-    if (pwd.length >= 8) score++;
-    if (pwd.length >= 12) score++;
-    if (/[A-Z]/.test(pwd) && /[a-z]/.test(pwd)) score++;
-    if (/\d/.test(pwd)) score++;
-    if (/[^A-Za-z0-9]/.test(pwd)) score++;
-    score = Math.min(score, 4);
-    for (let i = 1; i <= 4; i++) {
-        const bar = document.getElementById(prefix + i);
-        if (!bar) continue;
-        bar.className = 'strength-bar' + (i <= score ? ' active ' + (score <= 1 ? 'weak' : score <= 2 ? 'medium' : 'strong') : '');
-    }
-    const label = document.getElementById(labelId);
-    if (label) {
-        const cls = score <= 1 ? 'weak' : score <= 2 ? 'medium' : 'strong';
-        const txt = score <= 1 ? 'ضعيفة' : score <= 2 ? 'متوسطة' : 'قوية';
-        label.className = 'value ' + cls;
-        label.textContent = pwd.length ? txt : '—';
-    }
-}
-
-function checkPasswordMatch() {
-    const p1 = document.getElementById('signup-password').value;
-    const p2 = document.getElementById('signup-password2').value;
-    const err = document.getElementById('password-match-error');
-    const btn = document.getElementById('signup-final-btn');
-    const match = p1.length >= 8 && p1 === p2;
-    err.classList.toggle('show', p2.length > 0 && p1 !== p2);
-    btn.disabled = !match;
-}
-
-async function handleCreatePassword(event) {
-    event.preventDefault();
-    const p1 = document.getElementById('signup-password').value;
-    const p2 = document.getElementById('signup-password2').value;
-    if (p1 !== p2) return showToast('❌ كلمتا المرور غير متطابقتين', 'error');
-    setLoading(true, 'جاري إنشاء الحساب...');
-    try {
-        const data = await api('/api/auth/set-password', {
-            body: JSON.stringify({ email: signupData.email, password: p1 })
-        });
-        if (data.session_token) localStorage.setItem('zt_session', data.session_token);
-        if (data.user) { currentUser = data.user; localStorage.setItem('zt_user', JSON.stringify(data.user)); }
-        setLoading(false);
-        navigate('/welcome');
-    } catch (e) {
-        setLoading(false);
-        showToast('❌ ' + e.message, 'error');
-    }
-}
-
-/* ═══════════════════════════════════════════════════════════════
-   Helpers — Keys, Stats, Settings, Logout, UI utilities
-   ═══════════════════════════════════════════════════════════════ */
-
-const keyCache = {};
-
-async function loadKeys() {
-    const list = document.getElementById('keys-list');
-    const createBtn = document.getElementById('create-key-btn');
-    if (!list) return;
-    list.innerHTML = '<div style="text-align:center;padding:40px;color:var(--txt2)">⏳ جاري التحميل...</div>';
-    try {
-        const data = await api('/api/keys/list');
-        if (createBtn) createBtn.style.display = '';
-        if (!data.keys.length) {
-            list.innerHTML = '<div class="empty-state">' +
-                '<div class="icon">🔑</div>' +
-                '<h3>لا توجد مفاتيح بعد</h3>' +
-                '<p>أنشئ مفتاحك الأول لبدء استخدام API</p>' +
-                '<button class="btn btn-primary" onclick="openCreateKeyModal()">➕ إنشاء مفتاح جديد</button>' +
-                '</div>';
-            return;
-        }
-        list.innerHTML = data.keys.map(k => renderKeyItem(k)).join('');
-    } catch (e) {
-        list.innerHTML = '<div class="empty-state">' +
-            '<div class="icon">❌</div>' +
-            '<h3>خطأ</h3>' +
-            '<p>' + escapeHtml(e.message) + '</p>' +
-            '<button class="btn btn-primary" onclick="loadKeys()">🔄 إعادة المحاولة</button>' +
-            '</div>';
-    }
-}
-
-function renderKeyItem(k) {
-    const visible = keyCache[k.id];
-    const val = visible || (k.key_preview || '••••••••••••••••••••••••••');
-    const created = k.created_at ? new Date(k.created_at).toLocaleDateString('ar-EG') : '—';
-    const lastUsed = k.last_used_at ? new Date(k.last_used_at).toLocaleString('ar-EG') : 'لم يُستخدم بعد';
-
-    return '<div class="key-item">' +
-        '<div class="key-header">' +
-            '<div class="key-name">🔑 ' + escapeHtml(k.name || 'مفتاح') + '</div>' +
-            '<span class="key-status">● نشط</span>' +
-        '</div>' +
-        '<div class="key-value-wrapper">' +
-            '<div class="key-value" id="key-val-' + k.id + '">' + escapeHtml(val) + '</div>' +
-            '<div class="key-actions">' +
-                (visible
-                    ? '<button class="icon-btn" title="نسخ" onclick="copyText(\'' + escapeHtml(visible) + '\', \'📋 تم نسخ المفتاح\')">📋</button>'
-                    : '<button class="icon-btn" title="عرض المفتاح" onclick="revealKey(' + k.id + ')">👁️</button>') +
-                '<button class="icon-btn" title="إعادة إنشاء" onclick="openRegenerateKeyModal(' + k.id + ', \'' + escapeHtml(k.name).replace(/'/g,"\\'") + '\')">🔄</button>' +
-                '<button class="icon-btn" title="حذف" onclick="openDeleteKeyModal(' + k.id + ', \'' + escapeHtml(k.name).replace(/'/g,"\\'") + '\')">🗑️</button>' +
-            '</div>' +
-        '</div>' +
-        '<div class="key-meta">' +
-            '<span>📅 أُنشئ: ' + created + '</span>' +
-            '<span>⏱️ آخر استخدام: ' + lastUsed + '</span>' +
-        '</div>' +
-    '</div>';
-}
-
-async function revealKey(keyId) {
-    setLoading(true, 'جاري جلب المفتاح...');
-    try {
-        const data = await api('/api/keys/reveal', { body: JSON.stringify({ id: keyId }) });
-        setLoading(false);
-        if (data.key_value) {
-            keyCache[keyId] = data.key_value;
-            await loadKeys();
-        }
-    } catch (e) {
-        setLoading(false);
-        showToast('❌ ' + e.message, 'error');
-    }
-}
-
+/* ═══════════════════════════════════════════════════════
+   STATS
+   ═══════════════════════════════════════════════════════ */
 async function loadStats() {
     try {
         const data = await api('/api/user/stats');
-        document.getElementById('stat-keys').textContent = data.keys_count ?? 0;
-        document.getElementById('stat-tunnels').textContent = data.tunnels_count ?? 0;
-        document.getElementById('stat-requests').textContent = data.requests_total ?? 0;
+        const keysEl = document.getElementById('stat-keys');
+        const tunnelsEl = document.getElementById('stat-tunnels');
+        const requestsEl = document.getElementById('stat-requests');
+        if (keysEl) keysEl.textContent = data.keys_count ?? 0;
+        if (tunnelsEl) tunnelsEl.textContent = data.tunnels_count ?? 0;
+        if (requestsEl) requestsEl.textContent = data.requests_total ?? 0;
     } catch (e) {
-        // لا شيء — قد يكون المستخدم غير مسجل
+        // silent fail
     }
 }
 
-function updateUserUI() {
-    if (!currentUser) return;
-    const name = (currentUser.first_name || '') + ' ' + (currentUser.last_name || '');
-    document.getElementById('user-name-display').textContent = name.trim() || 'المستخدم';
-    document.getElementById('user-email-display').textContent = currentUser.email || '';
-    document.getElementById('user-avatar').textContent = (currentUser.first_name || 'م').charAt(0).toUpperCase();
-    document.getElementById('settings-user-id').textContent = currentUser.id || '—';
-    document.getElementById('settings-user-email').textContent = currentUser.email || '—';
-    document.getElementById('settings-user-joined').textContent = currentUser.created_at
-        ? new Date(currentUser.created_at).toLocaleDateString('ar-EG')
-        : '—';
-    const fn = document.getElementById('settings-firstname');
-    const ln = document.getElementById('settings-lastname');
-    if (fn) fn.value = currentUser.first_name || '';
-    if (ln) ln.value = currentUser.last_name || '';
-}
-
+/* ═══════════════════════════════════════════════════════
+   SETTINGS — update info / change password / delete account
+   ═══════════════════════════════════════════════════════ */
 async function handleUpdateInfo(event) {
     event.preventDefault();
     const firstName = document.getElementById('settings-firstname').value.trim();
     const lastName = document.getElementById('settings-lastname').value.trim();
     if (firstName.length < 2) return showToast('❌ الاسم قصير جداً', 'error');
+
     const btn = document.getElementById('update-info-btn');
     btn.disabled = true;
     setLoading(true, 'جاري الحفظ...');
     try {
         const data = await api('/api/user/update', {
-            body: JSON.stringify({ first_name: firstName, last_name: lastName })
+            body: JSON.stringify({
+                first_name: firstName,
+                last_name: lastName
+            })
         });
         setLoading(false);
-        if (data.user) { currentUser = data.user; localStorage.setItem('zt_user', JSON.stringify(data.user)); }
-        updateUserUI();
+        if (data.user) {
+            currentUser = data.user;
+            localStorage.setItem('zt_user', JSON.stringify(data.user));
+            updateUserUI();
+        }
         showToast('✅ تم حفظ التغييرات');
+        btn.disabled = false;
     } catch (e) {
         setLoading(false);
         showToast('❌ ' + e.message, 'error');
-    } finally {
         btn.disabled = false;
     }
 }
 
 async function handleChangePassword(event) {
     event.preventDefault();
-    const oldP = document.getElementById('settings-old-password').value;
-    const newP1 = document.getElementById('settings-new-password').value;
-    const newP2 = document.getElementById('settings-new-password2').value;
+    const oldPw = document.getElementById('settings-old-password').value;
+    const newPw = document.getElementById('settings-new-password').value;
+    const newPw2 = document.getElementById('settings-new-password2').value;
     const err = document.getElementById('settings-pass-error');
-    if (newP1 !== newP2) {
+
+    if (newPw.length < 8) return showToast('❌ كلمة المرور قصيرة جداً (8 أحرف على الأقل)', 'error');
+    if (newPw !== newPw2) {
         err.classList.add('show');
         return showToast('❌ كلمتا المرور غير متطابقتين', 'error');
     }
     err.classList.remove('show');
+
     const btn = document.getElementById('change-password-btn');
     btn.disabled = true;
     setLoading(true, 'جاري تغيير كلمة المرور...');
     try {
-        await api('/api/user/change-password', {
-            body: JSON.stringify({ old_password: oldP, new_password: newP1 })
+        await api('/api/user/password', {
+            body: JSON.stringify({
+                old_password: oldPw,
+                new_password: newPw
+            })
         });
         setLoading(false);
         showToast('✅ تم تغيير كلمة المرور');
         document.getElementById('settings-old-password').value = '';
         document.getElementById('settings-new-password').value = '';
         document.getElementById('settings-new-password2').value = '';
+        btn.disabled = false;
     } catch (e) {
         setLoading(false);
         showToast('❌ ' + e.message, 'error');
-    } finally {
         btn.disabled = false;
     }
 }
 
 function openDeleteAccountModal() {
-    openConfirmModal({
-        title: 'حذف الحساب نهائياً؟',
-        icon: '🗑️',
-        message: 'سيتم حذف حسابك وجميع بياناتك <strong style="color:var(--red)">نهائياً</strong>.<br><br>لا يمكن التراجع عن هذه العملية.',
-        confirmLabel: '🗑️ نعم، احذف حسابي',
-        onConfirm: confirmDeleteAccount
+    openModal({
+        title: 'حذف الحساب نهائياً',
+        icon: '⚠️',
+        bodyHTML:
+            '<div class="alert alert-error" style="margin-bottom:16px">' +
+                '<span class="alert-icon">⚠️</span>' +
+                '<div><strong>تحذير خطير!</strong><br>سيتم حذف جميع بياناتك، مفاتيحك، وأنفاقك نهائياً ولا يمكن التراجع.</div>' +
+            '</div>' +
+            '<p style="margin-bottom:10px">اكتب كلمة <strong style="color:var(--red)">DELETE</strong> للتأكيد:</p>' +
+            '<div class="modal-input-wrap">' +
+                '<input type="text" class="modal-input ltr" id="modal-delete-confirm" placeholder="DELETE">' +
+            '</div>',
+        buttons: [
+            { label: 'إلغاء', className: 'btn-ghost' },
+            { label: '🗑️ حذف الحساب', className: 'btn-danger', close: false, onClick: () => {
+                const v = (document.getElementById('modal-delete-confirm')?.value || '').trim();
+                if (v !== 'DELETE') return showToast('❌ اكتب DELETE للتأكيد', 'error');
+                confirmDeleteAccount();
+            }}
+        ]
     });
 }
 
 async function confirmDeleteAccount() {
     setLoading(true, 'جاري حذف الحساب...');
     try {
-        await api('/api/user/delete', {});
+        await api('/api/user/delete');
         setLoading(false);
+        closeModal();
         localStorage.removeItem('zt_session');
         localStorage.removeItem('zt_user');
         currentUser = null;
         showToast('🗑️ تم حذف الحساب');
-        setTimeout(() => navigate('/'), 500);
+        navigate('/');
     } catch (e) {
         setLoading(false);
         showToast('❌ ' + e.message, 'error');
     }
 }
 
-function handleLogout() {
-    localStorage.removeItem('zt_session');
-    localStorage.removeItem('zt_user');
-    currentUser = null;
-    showToast('👋 تم تسجيل الخروج');
-    navigate('/login');
-}
-
-function toggleSidebar(force) {
-    const sb = document.getElementById('sidebar');
-    const ov = document.getElementById('sidebar-overlay');
-    if (!sb || !ov) return;
-    const open = force === undefined ? !sb.classList.contains('open') : force;
-    sb.classList.toggle('open', open);
-    ov.classList.toggle('show', open);
-}
-
-function setLoading(show, text) {
-    const el = document.getElementById('loading');
-    const txt = document.getElementById('loading-text');
-    if (!el) return;
-    if (show) {
-        if (txt) txt.textContent = text || 'جاري المعالجة...';
-        el.classList.add('show');
-    } else {
-        el.classList.remove('show');
-    }
-}
-
-let toastTimer = null;
-function showToast(msg, type) {
-    const el = document.getElementById('toast');
-    const txt = document.getElementById('toast-text');
-    const icon = document.getElementById('toast-icon');
-    if (!el) return;
-    if (txt) txt.textContent = msg;
-    if (icon) icon.textContent = type === 'error' ? '❌' : '✅';
-    el.className = 'toast show ' + (type || 'success');
-    clearTimeout(toastTimer);
-    toastTimer = setTimeout(() => { el.classList.remove('show'); }, 3500);
-}
-
-async function copyText(text, successMsg) {
-    try {
-        if (navigator.clipboard && window.isSecureContext) {
-            await navigator.clipboard.writeText(text);
-        } else {
-            const ta = document.createElement('textarea');
-            ta.value = text;
-            ta.style.position = 'fixed';
-            ta.style.opacity = '0';
-            document.body.appendChild(ta);
-            ta.select();
-            document.execCommand('copy');
-            document.body.removeChild(ta);
-        }
-        showToast(successMsg || '📋 تم النسخ');
-    } catch (e) {
-        showToast('❌ فشل النسخ — انسخ يدوياً', 'error');
-    }
-}
-
-function escapeHtml(s) {
-    if (s == null) return '';
-    return String(s)
-        .replace(/&/g, '&amp;')
-        .replace(/</g, '&lt;')
-        .replace(/>/g, '&gt;')
-        .replace(/"/g, '&quot;')
-        .replace(/'/g, '&#39;');
-}
-
-/* ═══════════════════════════════════════════════════════════════
-   Boot — تحميل الجلسة وتشغيل التوجيه
-   ═══════════════════════════════════════════════════════════════ */
-(function init() {
-    const stored = localStorage.getItem('zt_user');
-    const session = localStorage.getItem('zt_session');
-    if (stored && session) {
-        try { currentUser = JSON.parse(stored); } catch { currentUser = null; }
-    }
+/* ═══════════════════════════════════════════════════════
+   EVENT LISTENERS / BOOT
+   ═══════════════════════════════════════════════════════ */
+document.addEventListener('DOMContentLoaded', () => {
     setupCodeInputs('verify-code-inputs');
     setupCodeInputs('reset-code-inputs');
+
+    // Password match live check in settings
+    const np2 = document.getElementById('settings-new-password2');
+    const np1 = document.getElementById('settings-new-password');
+    if (np1 && np2) {
+        const check = () => {
+            const err = document.getElementById('settings-pass-error');
+            if (err) err.classList.toggle('show', np2.value && np1.value !== np2.value);
+        };
+        np1.addEventListener('input', check);
+        np2.addEventListener('input', check);
+    }
+
+    // Initial routing
+    if (!location.hash) location.hash = '/';
     handleRoute();
-})();
+});
+
+// Global error handler
+window.addEventListener('error', e => {
+    console.error('[ZONE TUNNEL]', e.error || e.message);
+});
+
+// Scroll to top when clicking logo
+window.scrollToTop = () => window.scrollTo({ top: 0, behavior: 'smooth' });
 </script>
 </body>
 </html>
